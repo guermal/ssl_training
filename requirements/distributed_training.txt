@@ -1,0 +1,3 @@
+-r base_training.txt
+-r common_distributed.txt
+-r heavy.txt

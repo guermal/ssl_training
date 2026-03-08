@@ -1,0 +1,5 @@
+# Heavy dependencies for SSL training
+open_clip_torch>=3.2.0
+tensorboard>=2.14.0
+wandb>=0.16.0
+mpi4py>=3.1.0
