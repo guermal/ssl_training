@@ -265,6 +265,3 @@ For issues or questions:
 3. Check S3 bucket permissions
 4. Verify EC2 instance status
 
-## License
-
-This project is part of the Veesion data-distributed-execution framework.
